@@ -1,0 +1,593 @@
+
+
+#Amenities .swiper {
+    /* padding-left: 3%; */
+    margin-top: 40px
+}
+
+@media(max-width: 767px) {
+    #Amenities .swiper {
+        padding-left: 0%
+    }
+}
+
+#Amenities .ProjectAmenitiesTabs {
+    margin-top: 40px;
+    padding: 0px 50px;
+}
+
+#Amenities .nav-tabs {
+    border: none;
+    margin: auto;
+    width: fit-content
+}
+
+#Amenities {
+    overflow: hidden;
+    position: relative;
+}
+
+#Amenities img.decorategreen {
+    position: absolute;
+    top: -56px;
+    left: -56px;
+    width: 169px;
+    height: auto;
+    z-index: 10;
+    /* clip-path: polygon(0 0, 70% 0, 70% 70%, 0 70%); */
+    /* transform: rotate(178deg); */
+}
+
+@media (max-width: 767px) {
+    #Amenities img.decorategreen {
+        top: -52px;
+        left: -52px;
+        width: 130px;
+        /* transform: rotate(180deg);  */
+        /* clip-path: polygon(0 0, 60% 0, 60% 60%, 0 60%);  */
+    }
+}
+
+
+#Amenities {
+    background-color: #000;
+    position: relative;
+    overflow: hidden;
+    padding: 50px 0px
+}
+
+#Amenities .projecthilight-back-vet {
+    position: absolute;
+    left: 0px;
+    top: 0%;
+    opacity: .7
+}
+
+#Amenities .container {
+    position: relative
+}
+
+#Amenities .projectAmenitiesList {
+    margin-top: 60px
+}
+
+#Amenities .projectAmenitiesList .projectAmenities1 {
+    margin-top: 80px
+}
+
+@media(max-width: 767px) {
+    #Amenities .projectAmenitiesList .projectAmenities1 {
+        margin-top: 0px
+    }
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards {
+    border: solid 1px var(--White);
+    margin-bottom: 30px;
+    position: relative
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards .CardsInner {
+    background-color: var(--White);
+    height: 250px;
+    position: relative;
+    padding: 30px;
+    z-index: 2;
+    transition: .5s
+}
+
+@media(max-width: 767px) {
+    #Amenities .projectAmenitiesList .projectAmenitiesLCards .CardsInner {
+        height: 250px
+    }
+
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards .CardsInner .AmenitiesIcon {
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+    transition: .2s
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards .CardsInner .AmenitiesIcon span:nth-child(2) {
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    z-index: 2;
+    clip-path: circle(0% at 50% 50%)
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards .CardsInner p {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    padding: 20px;
+    z-index: 2;
+    transition: .2s;
+    color: var(--black);
+    font-size: 18px;
+    line-height: 1.2;
+    /* font-weight: var(--font-weight-600) */
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background-color: #fff;
+    z-index: 1;
+    transition: .5s
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards:hover::before {
+    top: 10px;
+    left: 10px
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards:hover .CardsInner {
+    background-color: var(--black)
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards:hover .CardsInner p {
+    color: var(--White)
+}
+
+#Amenities .projectAmenitiesList .projectAmenitiesLCards:hover .CardsInner .AmenitiesIcon span:nth-child(2) {
+    clip-path: circle(100% at 50% 50%);
+    transition: all 1.3s cubic-bezier(0.645, 0.045, 0.355, 1) 0s
+}
+
+.projectAmenitiesLeft {
+    color: #fff !important;
+}
+
+.projectAmenities p {
+    color: #fff !important;
+}
+
+@media(max-width: 767px) {
+    #Amenities {
+        padding: 40px 0px 80px;
+        height: auto
+    }
+
+    #Amenities .projectAmenitiesLeft {
+        margin-bottom: 10px
+    }
+}
+
+#Amenities {
+    padding: 10px 0px;
+    background-color: #fff !important;
+    /* background: url(../img/texture02.webp); */
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+
+
+
+@media(max-width: 767px) {
+    #Amenities .nav-tabs {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap
+    }
+
+    #Amenities .ProjectAmenitiesTabs {
+        margin-top: 40px;
+        padding: 0px;
+    }
+
+    .galleryImg img {
+        border: 1px solid #000;
+        padding: 10px;
+    }
+}
+
+.nav-tabs {
+    border-bottom: none;
+}
+
+#Amenities .nav-tabs .nav-link {
+    padding: 20px 30px;
+    padding-bottom: 15px;
+    font-size: 20px;
+    line-height: 1.2em;
+    /* font-weight: var(--font-weight-300); */
+    color: var(--TextColor);
+    border: none;
+    border-radius: 0px;
+    opacity: 1;
+    margin-bottom: 10px;
+    display: flex;
+    text-align: left
+}
+
+#Amenities .nav-tabs .nav-link span {
+    display: inline-block;
+    margin-right: 10px
+}
+
+#Amenities .nav-tabs .nav-link.active {
+    color: var(--White);
+    background-color: var(--black);
+    opacity: 1;
+    /* font-weight: var(--font-weight-600) */
+}
+
+#Amenities .nav-tabs .nav-link.active svg circle {
+    fill: #bf56a0
+}
+
+#Amenities .nav-tabs .nav-link.active svg path {
+    fill: var(--White);
+    stroke: var(--White)
+}
+
+#Amenities .nav-tabs .nav-link:nth-child(1).active {
+    background-color: #000;
+}
+
+#Amenities .nav-tabs .nav-link:nth-child(2).active {
+    background-color: #000;
+}
+
+#Amenities .nav-tabs .nav-link:nth-child(3).active {
+    background-color: #b38868
+}
+
+#Amenities .nav-tabs .nav-link:nth-child(4).active {
+    background-color: #c59a5b
+}
+
+#Amenities .blueClr {
+    background-color: #000;
+}
+
+#Amenities .wellnessClr {
+    background-color: #000;
+}
+
+#Amenities .ExplorationClr {
+    background-color: #b38868
+}
+
+#Amenities .ClubClr {
+    background-color: #c59a5b
+}
+
+#Amenities .galleryImg {
+    /*height: 540px;*/
+    overflow: hidden;
+    position: relative
+}
+
+/* #Amenities .galleryImg img {
+    width: 100%;
+    height: 540px;
+} */
+
+@media(max-width: 767px) {
+    /* #Amenities .galleryImg img {
+        height: 340px
+    } */
+}
+
+#Amenities .galleryImg .gallerylabel {
+    text-transform: uppercase;
+    position: absolute;
+    /* font-weight: var(--font-weight-700); */
+    color: var(--White);
+    font-size: 12px;
+    bottom: 20px;
+    left: 20px;
+    background-color: var(--gold);
+    padding: 5px 10px
+}
+
+@media(max-width: 767px) {
+    #Amenities .galleryImg {
+        height: auto
+    }
+}
+
+#Amenities .swiper-button-next:after,
+#Amenities .swiper-button-prev:after {
+    display: none
+}
+
+#Amenities .swiper-button-next,
+#Amenities .swiper-button-prev {
+
+    width: 60px
+}
+
+@media(max-width: 767px) {
+
+    #Amenities .swiper-button-next,
+    #Amenities .swiper-button-prev {
+        width: 28px;
+        height: 28px;
+    }
+
+    #Amenities .swiper-button-next img,
+    #Amenities .swiper-button-prev img {
+        width: 29px;
+    }
+}
+
+#Amenities .swiper-button-prev {
+    left: 70px
+}
+
+#Amenities .swiper-button-next {
+    right: 30px
+}
+
+#Amenities .swiper-button-next:after,
+#Amenities .swiper-button-prev:after {
+    display: none
+}
+
+#Amenities .swiper-button-next,
+#Amenities .swiper-button-prev {
+    width: 60px
+}
+
+#Amenities .swiper-button-prev {
+    left: 70px
+}
+
+#Amenities .swiper-button-next {
+    right: 30px
+}
+
+
+
+#Amenities .AmenitiesRight {
+    padding: 20px 30px;
+    position: relative;
+    height: 100%
+}
+
+#Amenities .AmenitiesRight .amenitiesTitle {
+    color: var(--White);
+    /* font-weight: var(--font-weight-700); */
+    font-size: 36px;
+    display: flex;
+    line-height: 1.1em
+}
+
+#Amenities .AmenitiesRight .amenitiesTitle .icon {
+    display: inline-block;
+    margin-right: 10px;
+    padding-top: 11px
+}
+
+@media(max-width: 767px) {
+    #Amenities .AmenitiesRight .amenitiesTitle {
+        font-size: 32px
+    }
+
+    #Amenities .swiper-button-next,
+    #Amenities .swiper-button-prev {
+        width: 50px;
+    }
+
+    #Amenities .swiper-button-prev {
+        left: 5px;
+    }
+
+    #Amenities .swiper-button-next {
+        right: 5px;
+    }
+
+    #Amenities .swiper-button-prev {
+        left: 0%;
+    }
+
+    #Amenities .swiper-button-next {
+        right: 0%;
+    }
+
+}
+
+#Amenities .AmenitiesRight .desc {
+    color: var(--White);
+    font-size: 22px;
+    line-height: 1.2em;
+    /* font-weight: var(--font-weight-400); */
+    margin-top: 20px;
+    border-bottom: solid 1px var(--White);
+    border-top: solid 1px var(--White);
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-bottom: 30px
+}
+
+@media(max-width: 767px) {
+    #Amenities .AmenitiesRight .desc {
+        margin-bottom: 20px
+    }
+}
+
+#Amenities .AmenitiesRight .AmenitiesList p {
+    text-transform: capitalize;
+    color: var(--White);
+    font-size: 14px;
+    margin-bottom: 6px
+}
+
+#Amenities .AmenitiesRight .swipemore {
+    position: absolute;
+    /* font-weight: var(--font-weight-700); */
+    color: var(--White);
+    font-size: 14px;
+    bottom: 20px;
+    right: 20px
+}
+
+@media(max-width: 767px) {
+    #Amenities .AmenitiesRight .swipemore {
+        display: none
+    }
+}
+
+@media(max-width: 767px) {
+    #Amenities .AmenitiesRight {
+        padding: 20px
+    }
+}
+
+@media(max-width: 767px) {
+    #Amenities {
+        padding: 40px 0px;
+        height: auto
+    }
+
+    #Amenities .ProjectAmenitiesLeft {
+        margin-bottom: 10px
+    }
+}
+
+#Amenities .swiper-pagination-bullet {
+    width: 24px;
+    height: 7px;
+    border-radius: 8px;
+    background-color: var(--White);
+    opacity: .5
+}
+
+#Amenities .swiper-pagination-bullet-active {
+    opacity: 1;
+    background-color: var(--gold)
+}
+
+#iconic {
+    position: relative;
+    overflow: hidden;
+    height: 800px;
+    background: #fff;
+    background-position: center;
+    background-size: cover;
+    overflow: hidden
+}
+
+@media(max-width: 767px) {
+    #iconic {
+        height: auto
+    }
+}
+
+#iconic .iconic-bg {
+    position: absolute;
+    margin: auto;
+    top: 0px;
+    left: 0%;
+    right: 0px
+}
+
+#iconic .iconic-bg img {
+    width: 100%
+}
+
+@media(max-width: 767px) {
+    #iconic .iconic-bg {
+        position: relative
+    }
+}
+
+#iconic .container {
+    position: relative;
+    z-index: 1;
+    padding-top: 100px
+}
+
+@media(max-width: 767px) {
+    #iconic .container {
+        padding-top: 40px
+    }
+}
+
+#iconic .container .iconicRight {
+    padding-top: 80px;
+    padding-right: 60px
+}
+
+@media(max-width: 767px) {
+    #iconic .container .iconicRight {
+        padding-top: 20px;
+        padding-right: 0px
+    }
+}
+
+.leisureSlider-prev img,
+.leisureSlider-next img {
+    width: 40px;
+    /* kam kar diya */
+    height: 40px;
+    /* kam kar diya */
+    object-fit: contain;
+}
+
+#Amenities .swiper-slide {
+    margin: 0;
+    padding: 0;
+}
+
+#Amenities .galleryImg img {
+    width: 100%;
+    display: block;
+}
+
+
+
+/* Remove ALL default swiper arrow styles */
+.swiper-button-prev,
+.swiper-button-next {
+    background: none !important;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Remove default svg mask (important fix) */
+.swiper-button-prev svg,
+.swiper-button-next svg {
+    display: none !important;
+}
+
+
+

@@ -1,0 +1,306 @@
+
+.moreInfromation-wrp .moreInfromation-lhs {
+    height: 600px;
+    overflow: hidden
+}
+
+.moreInfromation-wrp .moreInfromation-lhs img {
+    width: 100%;
+    height: 110%;
+    object-fit: cover
+}
+
+@media(max-width: 767px) {
+    .moreInfromation-wrp .moreInfromation-lhs {
+        height: auto
+    }
+}
+
+.moreInfromation-wrp .moreInfromation-rhs {
+    padding: 20px 50px;
+    align-content: center;
+    height: 100%;
+}
+
+@media(max-width: 767px) {
+    .moreInfromation-wrp .moreInfromation-rhs {
+        padding: 20px;
+        padding-bottom: 30px
+    }
+}
+
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight {
+    margin-top: 30px
+}
+
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box {
+    position: relative
+}
+
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box input,
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box select,
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box textarea {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    /*color: #fff !important;*/
+    margin-bottom: 0px !important;
+    border: none;
+    border-bottom: 1px solid #fff;
+    outline: none;
+    background: rgba(0, 0, 0, 0)
+}
+
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box select {
+    background: #000;
+}
+
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box .labeltag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #fff;
+    opacity: .7;
+    pointer-events: none;
+    transition: .5s
+}
+
+.form-control:focus {
+    box-shadow: unset;
+}
+
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box input:focus~.labeltag,
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box textarea:focus~.labeltag,
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box textarea:valid~.labeltag,
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box .user-box input:valid~.labeltag {
+    top: -20px;
+    left: 0;
+    color: #fff;
+    opacity: 1;
+    font-size: 12px
+}
+
+.moreInfromation-wrp .moreInfromation-rhs .getintouchRight .login-box form a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+    color: #000;
+    opacity: 1;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    overflow: hidden;
+    transition: .5s;
+    margin-top: 40px;
+    letter-spacing: 4px
+}
+
+.moreInfromation-wrp .form-group {
+    display: block;
+    margin-bottom: 15px
+}
+
+.moreInfromation-wrp .form-group input {
+    padding: 0;
+    height: initial;
+    width: initial;
+    margin-bottom: 0 !important;
+    display: none;
+    cursor: pointer
+}
+
+#phone::placeholder {
+    font-weight: 400 !important;
+    color: #888 !important;
+    /* Optional: change placeholder color */
+}
+
+.moreInfromation-wrp .form-group .labeltag {
+    position: relative;
+    cursor: pointer;
+    opacity: .6
+}
+
+.moreInfromation-wrp .form-group .labeltag:before {
+    content: "";
+    -webkit-appearance: none;
+    background-color: rgba(0, 0, 0, 0);
+    border: 2px solid #414042;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .05), inset 0px -15px 10px -12px rgba(0, 0, 0, .05);
+    padding: 10px;
+    display: inline-block;
+    position: relative;
+    vertical-align: middle;
+    cursor: pointer;
+    margin-right: 5px;
+    transform: translateY(-3px)
+}
+
+.moreInfromation-wrp .form-group input:checked+.labeltag:after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 3px;
+    left: 9px;
+    width: 6px;
+    height: 14px;
+    border: solid #414042;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg)
+}
+
+.moreInfromation-wrp button {
+    background-color: rgba(0, 0, 0, 0);
+    padding: 0px;
+    margin-top: 30px
+}
+
+
+
+.moreInfromation-wrpx {
+    background-color: #fff !important;
+    
+}
+
+.moreInfromation-wrp {
+    width: 100%;
+    margin: 0 auto;
+    background-image: url(../../component/images/textureoverview.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0px;
+    margin-top: 0px;
+    color: #fff;
+    position: relative
+}
+
+
+
+.boxcard {
+    display: inline-block;
+    /* border: solid 1px #229686; */
+    color: var(--gold);
+    /* text-transform: uppercase; */
+    font-size: 13px;
+    font-weight: var(--font-weight-300);
+    position: relative;
+ 
+    padding: 0;
+}
+
+.boxcard span {
+    padding: 10px 10px;
+    display: block;
+    position: relative;
+    z-index: 1;
+    background-color: #fff;
+    color: #000;
+    border: 1.5px solid #fff;
+    transition: .5s;
+    height: 85px;
+    font-weight: unset !important;
+    align-content: center;
+    font-weight: 100 !important;
+}
+
+.boxcard span strong {
+    position: relative;
+    z-index: 1
+}
+
+.boxcard span::before {
+    content: "";
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    height: 100%;
+    width: 0%;
+    background-color: #6e7b47;
+    color: #fff;
+    transition: all 600ms cubic-bezier(0.645, 0.045, 0.355, 1) 0s;
+    background-repeat: no-repeat;
+    background-position: 97% center;
+    font-weight: 100;
+}
+
+.boxcard::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    height: 100%;
+    width: 100%
+}
+
+.boxcard:hover::before {
+    border: solid 1px var(--brown)
+}
+
+.boxcard:hover span {
+    color: var(--White);
+}
+
+.boxcard:hover span::before {
+    width: 100%;
+}
+
+.float {
+    position: fixed;
+    z-index: 9;
+    bottom: 8%;
+    right: 1%;
+}
+
+.hover-effect {
+    display: inline-block;
+    overflow: hidden;
+    position: relative;
+}
+
+.hover-effect img {
+    transition: transform 0.5s ease, filter 0.5s ease;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hover-effect:hover img {
+    transform: scale(1.1);
+    /* Zoom in */
+    filter: brightness(1.1);
+    /* Optional: brighten */
+}
+
+.background-pulse {
+    position: relative;
+    z-index: 1;
+    padding: 10px 20px;
+    background: #6e7b47;
+    /* Base background color */
+    border-radius: 8px;
+    overflow: hidden;
+    color: #fff;
+    animation: pulseShadow 2s infinite;
+}
+
+/* Pulse animation for background and shadow */
+@keyframes pulseShadow {
+    0% {
+        background-color: #6e7b47;
+        box-shadow: 0 0 20px rgba(146, 155, 121, 0.2);
+    }
+
+    50% {
+        background-color: #6e7b47;
+        box-shadow: 0 0 20px rgba(146, 155, 121, 0.5);
+    }
+
+    100% {
+        background-color: #6e7b47;
+        box-shadow: 0 0 20px rgba(146, 155, 121, 0.8);
+    }
+}

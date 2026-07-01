@@ -1,0 +1,124 @@
+
+
+/* ================= ROOT ================= */
+
+/* ================= SECTION ================= */
+#location {
+  position: relative;
+  overflow: hidden;
+  padding: 40px 0;
+  color: var(--white);
+  background-image: url("../../component/images/texturenew02.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ================= DECOR IMAGE ================= */
+#location .decorategreen {
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 170px;
+  z-index: 10;
+}
+
+/* ================= TITLES ================= */
+#location .common-ttlenew h2 {
+  color: var(--white);
+}
+
+#location .common-ttle {
+  color: var(--white);
+}
+
+/* ================= ACCORDION ================= */
+#location .accordion {
+  margin-top: 40px;
+}
+
+#location .accordion-item {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+#location .accordion-button,
+#location .accordion-button:not(.collapsed) {
+  background: transparent !important;
+  color: var(--white);
+  font-size: 18px;
+  padding-left: 0;
+  box-shadow: none;
+}
+
+#location .accordion-button:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+/* Accordion arrow */
+#location .accordion-button::after {
+  background-image: url(
+    "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>"
+  );
+}
+
+/* ================= LOCATION LIST ================= */
+#location .locationList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#location .locationList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 16px;
+  padding: 6px 0 6px 20px;
+  color: var(--white);
+
+  background-repeat: no-repeat;
+  background-position: left center;
+
+  transition: all 0.3s ease;
+}
+
+#location .locationList li span {
+  white-space: nowrap;
+}
+
+#location .locationList li:hover {
+  margin-left: 3px;
+}
+
+/* ================= MAP ================= */
+#location .col-lg-7 img {
+  border-radius: 6px;
+  max-width: 100%;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 991px) {
+  #location {
+    padding: 40px 0;
+  }
+
+  #location .col-lg-7 {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  #location .decorategreen {
+    width: 130px;
+    top: -40px;
+    right: -40px;
+  }
+
+  #location .locationList li {
+    padding-left: 14px;
+    gap: 10px;
+  }
+}

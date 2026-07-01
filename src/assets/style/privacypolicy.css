@@ -1,0 +1,115 @@
+/* Container styling */
+#privacypolicy {
+  background-color: #6e7b47; /* Main background */
+  color: #fff;               /* Default text color */
+  font-family: 'Arial', sans-serif;
+  font-size: 1rem;           /* Base font size */
+  line-height: 1.7;          /* Better readability */
+  padding: 80px 15px 50px;   /* Top and bottom padding */
+}
+
+/* Headings */
+#privacypolicy h1 {
+  font-size: 2.5rem;       /* Main title */
+  font-weight: 700;        /* Bold */
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+#privacypolicy h2 {
+  font-size: 2rem;         /* Section title */
+  font-weight: 600;        /* Semi-bold */
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+#privacypolicy h3 {
+  font-size: 1.5rem;       /* Subsection title */
+  font-weight: 600;
+  margin-top: 2.5rem;
+  margin-bottom: 0.8rem;
+  text-align: left;
+}
+
+/* Paragraphs */
+#privacypolicy p {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+/* Lists */
+#privacypolicy ol,
+#privacypolicy ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+#privacypolicy ol li {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* Strong tags for emphasis */
+#privacypolicy strong {
+  font-weight: 600;
+}
+
+/* Underline for main heading */
+.underline {
+  display: inline-block;
+  border-bottom: 3px solid #fff;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  #privacypolicy {
+    padding: 60px 15px 30px;
+  }
+
+  #privacypolicy h1 {
+    font-size: 2rem;
+  }
+
+  #privacypolicy h2 {
+    font-size: 1.75rem;
+  }
+
+  #privacypolicy h3 {
+    font-size: 1.25rem;
+  }
+
+  #privacypolicy p,
+  #privacypolicy ol li {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 576px) {
+  #privacypolicy {
+    padding: 50px 10px 20px;
+  }
+
+  #privacypolicy h1 {
+    font-size: 1.75rem;
+  }
+
+  #privacypolicy h2 {
+    font-size: 1.5rem;
+  }
+
+  #privacypolicy h3 {
+    font-size: 1.15rem;
+  }
+
+  #privacypolicy p,
+  #privacypolicy ol li {
+    font-size: 0.9rem;
+  }
+}

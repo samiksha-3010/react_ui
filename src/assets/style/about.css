@@ -1,0 +1,67 @@
+
+/* SECTION */
+#aboutDeveloper {
+  position: relative;
+  padding: 80px 0;
+  background: url("../../component/images/texturenew01.webp") repeat-x center/cover;
+  opacity: 0.95;
+}
+
+/* INNER BOX */
+.aboutDeveloper-inner {
+  background-color: var(--white);
+  padding: 50px 100px;
+  color: var(--black);
+}
+
+/* DESCRIPTION */
+.aboutDeveloper-desc {
+  max-width: 900px;
+  margin: 30px auto 0;
+  opacity: 0.85;
+}
+
+/* STATS */
+.aboutDeveloper-details {
+  margin-top: 50px;
+}
+
+.infoNos {
+  background-color: #6e7b47;
+  color: var(--white);
+  padding: 20px;
+  text-align: center;
+  height: 140px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  transition: transform 0.3s ease;
+}
+
+.infoNos h3 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.infoNos p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.infoNos:hover {
+  transform: translateY(-5px);
+}
+
+/* MOBILE */
+@media (max-width: 991px) {
+  .aboutDeveloper-inner {
+    padding: 30px 20px;
+  }
+
+  .infoNos {
+    margin-bottom: 20px;
+    height: auto;
+  }
+}

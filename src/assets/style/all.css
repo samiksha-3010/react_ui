@@ -1,0 +1,351 @@
+
+:root {
+    --sandClr: #FFF3E9;
+    --darkBrown: #ac875b;
+    --gold: #ba8f59;
+    --white: #fff;
+    --black: #000;
+    --textColor: #414042;
+}
+#location {
+    position: relative; 
+    overflow: hidden;
+}
+
+#location img.decorategreen {
+    position: absolute;
+    top: -51px;
+    right: -52px;
+    width: 169px;
+    height: auto;
+    z-index: 10;
+    /* clip-path: polygon(0 0, 70% 0, 70% 70%, 0 70%);
+    transform: rotate(270deg); */
+}
+
+/* Mobile adjustments */
+@media (max-width: 767px) {
+    #location img.decorategreen {
+              top: -52px;     
+        right: -56px;     
+        width: 130px;   
+        /* transform: rotate(272deg); 
+        clip-path: polygon(0 0, 60% 0, 60% 60%, 0 60%);  */
+    }
+}
+
+
+
+#location {
+    background-image: url(../images/texturenew02.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    padding: 100px 0px;
+    overflow: hidden;
+    color: #fff;
+}
+
+/*.location-img img { border: 1px solid #000; }*/
+.googlemapsize {
+    height: 100%;
+    border: 1px solid #000;
+}
+
+@media(max-width: 767px) {
+    #location {
+        padding: 40px 0px;
+        height: auto
+    }
+
+    .googlemapsize {
+        height: 245px;
+    }
+}
+
+#location .locationmap {
+    position: absolute;
+    right: 0px;
+    top: 0px
+}
+
+@media(max-width: 767px) {
+    #location .locationmap {
+        position: relative
+    }
+}
+
+#location .locationmap .LocationPin {
+    position: absolute;
+    top: 0px
+}
+
+#location .locationmap .LocationPinName {
+    position: absolute;
+    top: 0px
+}
+
+#location .locationmap .LocationPin2 {
+    position: absolute;
+    top: 144px;
+    left: 310px
+}
+
+#location .locationmap .LocationPin2::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 100px;
+    position: absolute;
+    bottom: 0px;
+    left: 17px;
+    background-color: rgba(0, 0, 0, 0);
+    z-index: 1;
+    transition: .5s;
+    animation: pulse-animation 2s infinite
+}
+
+#location button:focus {
+    outline: none;
+    border: none;
+    box-shadow: none
+}
+
+#location .accordion {
+    margin-top: 40px
+}
+
+#location .accordion-item {
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    border-bottom: 1px solid #fff;
+}
+
+#location .accordion-button,
+#location .accordion-button:not(.collapsed) {
+    background-color: rgba(0, 0, 0, 0) !important;
+    /* font-weight: var(--font-weight-700); */
+    font-size: 18px;
+    color: #fff;
+}
+
+#location .locationList {
+    margin: 0px;
+    padding: 0px;
+    list-style-type: none
+}
+
+#location .locationList li {
+    position: relative;
+    background-image: url(../images/tri.svg);
+    background-repeat: no-repeat;
+    background-position: left center;
+    font-size: 16px;
+    padding: 3px 0px;
+    padding-left: 20px;
+    transition: .3s
+}
+
+@media(max-width: 767px) {
+    #location .locationList li {
+        padding-left: 13px;
+        padding-right: 55px;
+    }
+}
+
+#location .locationList li span {
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    /* font-weight: var(--font-weight-300) */
+}
+
+@media(max-width: 767px) {
+    #location .locationList li span {
+        display: block;
+        /* position: relative; */
+    }
+}
+
+#location .locationList li:hover {
+    color: #fff;
+    margin-left: 3px
+}
+
+#location .accordion-button:after {
+background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23FFFFFF'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>") !important;
+}
+
+@keyframes pulse-animation {
+    0% {
+        box-shadow: 0 0 0 0px rgba(144, 23, 73, .5)
+    }
+
+    100% {
+        box-shadow: 0 0 0 20px rgba(144, 23, 73, 0)
+    }
+}
+
+#location .mobilemap {
+    margin-top: 30px;
+    box-shadow: 0px 0px 15px -3px rgba(0, 0, 0, .1);
+    position: relative
+}
+
+#location .mobilemap a {
+    border: none;
+    outline: none
+}
+
+#location .mobilemap::after {
+    content: "Click to zoom";
+    width: fit-content;
+    height: 26px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+    bottom: 0px;
+    background-color: var(--black);
+    color: var(--White);
+    z-index: 1;
+    padding: 10px;
+    line-height: 5px;
+    /* font-weight: 700; */
+    font-size: 14px;
+    pointer-events: none
+}
+
+
+
+
+
+/* homepage use css */
+
+
+:root {
+    --sandClr: #FFF3E9;
+    --darkBrown: #ac875b;
+    --gold: #ba8f59;
+    --white: #fff;
+    --black: #000;
+    --textColor: #414042;
+}
+
+
+html, body {
+  overflow-x: hidden !important; 
+  max-width: 100% !important;
+}
+
+#root {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+/* #root {
+  
+    margin: 0 auto;
+    padding: 0rem;
+    text-align: center;
+} */
+#banner {
+    width: 100%;
+    /* height: 100vh; */
+    position: relative;
+    overflow: hidden;
+    background-color: var(--sandClr);
+   
+}
+
+.loadingScreen {
+    /* height: 100vh; */
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 9990;
+    transform-origin: left;
+    clip-path: inset(0% 0% 0% 0%);
+}
+
+.loadingScreen span {
+    width: 100%;
+    height: 33.333%;
+    display: block;
+    background-color: #6e7b47;
+}
+
+.bannerCenter {
+    width: 400px;
+    max-width: 100%;
+    text-align: center;
+    margin: auto;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 45%;
+    transform: translateY(-50%);
+    z-index: 9990;
+}
+
+.bannerCenter:after {
+    content: "";
+    background-color: rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    filter: blur(28px);
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 1s;
+}
+
+.bannerCenter.addBackShadow:after {
+    opacity: 1;
+}
+
+.logoLink {
+    display: inline-block;
+    width: 50%;
+}
+
+.logoImg {
+    width: 100%;
+    filter: invert(1);
+}
+
+.bannerCenter h5 {
+    color: var(--white);
+    font-size: 16px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.banner1 {
+    height: 100%;
+    position: relative;
+    transform: scale(1);
+    padding-top: 67px;
+}
+
+.banner1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 767px) {
+    .banner1 {
+        padding-top: 65px;
+    }
+    .bannerCenter {
+        width: 300px;
+    }
+}

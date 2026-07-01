@@ -1,0 +1,316 @@
+/* ========================================
+   WHYKASARA SECTION - CLEAN VERSION
+   ======================================== */
+#whykasara {
+    overflow: hidden;
+    position: relative;
+       padding: 40px 0px;
+}
+
+#whykasara h2 {
+    max-width: 80%;
+    margin: auto;
+}
+
+/* Card Styling */
+#whykasara .card {
+    border: 0;
+    background-color: unset !important;
+    border-radius: 0 !important;
+}
+
+#whykasara .card:hover {
+    -webkit-filter: unset;
+    filter: unset;
+}
+
+#whykasara .card:hover .card-img-overlay {
+    opacity: 0.8;
+}
+
+#whykasara h5.card-title {
+  font-family: 'Helvetica-Light';
+  font-style: normal;
+  font-size: 17px;
+  color: #fff;
+  line-height: 34px;
+
+  max-width: 98%;        
+  margin: 0 auto;       
+  text-align: center;
+bottom: 5px;
+border-radius: 0;
+  padding: 15px 0; 
+}
+
+
+/* Card Title */
+/* #whykasara h5.card-title {
+    font-family: 'Helvetica-Light';
+    font-display: swap;
+    font-style: normal;
+    font-size: 22px;
+    color: #fff;
+    line-height: 34px;
+    display: flex;
+    padding-left: 20px;
+    padding-right: 10px;
+} */
+
+/* Card Image Overlay */
+#whykasara .card-img-overlay,
+#whykasara img {
+    border-radius: 0 !important;
+    height: auto;
+    top: unset;
+}
+
+#whykasara .card-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* New Item Border */
+.newitem {
+    border: 1px solid #6e7b47;
+    margin: 5px;
+    overflow: hidden;
+}
+
+/* Decorative Green Image */
+#whykasara img.decorategreen {
+    position: absolute;
+    top: -51px;
+    left: -52px;
+    width: 170px;
+    height: auto;
+    z-index: 10;
+}
+
+/* ========================================
+   SWIPER CUSTOM NAVIGATION - BOTTOM CENTER
+   ======================================== */
+
+.kasara-slider-wrapper {
+    padding-bottom: 80px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.swiper-navigation-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    z-index: 10;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+    width: 60px;
+    height: 60px;
+    background-color: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+    background-color: #f5f5f5;
+    border-color: #999;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    transform: scale(1.05);
+}
+
+.swiper-button-prev-custom svg,
+.swiper-button-next-custom svg {
+    color: #333;
+    flex-shrink: 0;
+}
+
+.swiper-button-prev-custom:hover svg,
+.swiper-button-next-custom:hover svg {
+    color: #000;
+}
+
+/* Disable default Swiper buttons */
+.mySwiper .swiper-button-prev,
+.mySwiper .swiper-button-next {
+    display: none;
+}
+
+/* Swiper Container */
+.mySwiper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.mySwiper .swiper-wrapper {
+    display: flex;
+}
+
+.mySwiper .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+/* ========================================
+   SWIPER PAGINATION
+   ======================================== */
+
+.mySwiper .swiper-pagination {
+    bottom: -45px;
+}
+
+.mySwiper .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background: #ccc;
+    opacity: 1;
+    margin: 0 5px;
+}
+
+.mySwiper .swiper-pagination-bullet-active {
+    background: #6e7b47;
+    width: 12px;
+    height: 12px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablet */
+@media (max-width: 991px) {
+    .kasara-slider-wrapper {
+        padding-bottom: 75px;
+    }
+    
+    .swiper-button-prev-custom,
+    .swiper-button-next-custom {
+        width: 55px;
+        height: 55px;
+    }
+    
+    .swiper-navigation-bottom {
+        gap: 15px;
+        bottom: 10px;
+    }
+    
+    #whykasara h5.card-title {
+        font-size: 20px;
+        line-height: 30px;
+    }
+}
+
+/* Mobile - Decorative */
+@media (max-width: 767px) {
+    #whykasara img.decorategreen {
+        top: -52px;
+        left: -56px;
+        width: 130px;
+    }
+    
+    #whykasara h5.card-title {
+        font-size: 18px;
+        line-height: 28px;
+        padding-left: 15px;
+        padding-right: 10px;
+    }
+}
+
+/* Mobile - Small */
+@media (max-width: 576px) {
+    .kasara-slider-wrapper {
+        padding-bottom: 75px;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    
+    .swiper-button-prev-custom,
+    .swiper-button-next-custom {
+        width: 48px;
+        height: 48px;
+    }
+    
+    .swiper-button-prev-custom svg,
+    .swiper-button-next-custom svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .swiper-navigation-bottom {
+        gap: 12px;
+        bottom: 8px;
+    }
+    
+    .mySwiper .swiper-pagination {
+        bottom: -48px;
+    }
+    
+    .newitem {
+        margin: 2px;
+    }
+    
+    #whykasara h5.card-title {
+        font-size: 16px;
+        line-height: 24px;
+        padding-left: 12px;
+        padding-right: 8px;
+    }
+    
+    #whykasara .card-img-overlay {
+        padding: 10px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 400px) {
+    .swiper-button-prev-custom,
+    .swiper-button-next-custom {
+        width: 42px;
+        height: 42px;
+    }
+    
+    .swiper-button-prev-custom svg,
+    .swiper-button-next-custom svg {
+        width: 18px;
+        height: 18px;
+    }
+    
+    .swiper-navigation-bottom {
+        gap: 10px;
+        bottom: 5px;
+    }
+    
+    #whykasara h5.card-title {
+        font-size: 14px;
+        line-height: 20px;
+        padding-left: 10px;
+    }
+    
+    .kasara-slider-wrapper {
+        padding-bottom: 70px;
+    }
+}
+
+/* Prevent horizontal scroll */
+body {
+    overflow-x: hidden;
+}
+
+#whykasara .container-fluid {
+    overflow-x: hidden;
+}

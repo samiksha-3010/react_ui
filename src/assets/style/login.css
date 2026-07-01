@@ -1,0 +1,158 @@
+/* ================= MODAL ================= */
+.modal {
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+#enqueryFormPopup .modal-dialog {
+  max-width: 70%;
+}
+
+@media (max-width: 768px) {
+  #enqueryFormPopup .modal-dialog {
+    max-width: 95%;
+  }
+}
+
+.customModal {
+  border-radius: 0;
+  overflow: hidden;
+}
+
+/* ================= IMAGE ================= */
+.imgheight {
+  height: 100%;
+  width: 100%;
+
+}
+
+/* ================= FORM SECTION ================= */
+.formSection {
+  background: #f4f4f4;
+}
+
+/* ================= CLOSE BUTTON ================= */
+.Close_btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  z-index: 5;
+  cursor: pointer;
+}
+
+/* ================= HEADING ================= */
+.formheading {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #2b2b2b;
+}
+
+/* ================= INPUTS ================= */
+.user-box {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.user-box input {
+  color: #2b2b2b !important;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #cfcfcf;
+  outline: none;
+  padding: 10px 0;
+  font-size: 15px;
+  background: transparent;
+}
+
+.user-box input:focus {
+  border-bottom: 1px solid #6e7b47;
+}
+
+.user-box label {
+  position: absolute;
+  left: 0;
+  top: -14px;
+  font-size: 13px;
+  color: #888;
+}
+
+/* ================= PHONE ================= */
+.iti {
+  width: 100%;
+}
+
+.tel-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #cfcfcf;
+  padding: 10px 10px 10px 60px;
+  font-size: 15px;
+  outline: none;
+  background: transparent;
+}
+
+.iti__country-list {
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 99999;
+}
+
+/* ================= CHECKBOX ================= */
+.checkbox-label {
+  font-size: 10px;
+  line-height: 1.5;
+  display: flex;
+  align-items: flex-start;
+}
+/* ================= BUTTON ================= */
+.SubmitBtn {
+  font-size: 16px;
+  padding: 14px 50px;
+  background-color: #6e7b47;
+  color: #fff;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  min-width: 200px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.SubmitBtn span {
+  display: inline-block;
+  transform: translateY(-2px);
+  transition: transform 0.4s ease;
+}
+
+.SubmitBtn:hover {
+  background-color: #000;
+  padding-right: 60px;
+}
+
+.SubmitBtn:hover span {
+  transform: translate(10px, -2px);
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .formheading {
+    font-size: 24px;
+  }
+
+  .SubmitBtn {
+    font-size: 15px;
+    padding: 12px 30px;
+  }
+}
+
+#enqueryFormPopup .iti__selected-dial-code {
+    color: #a09999 !important;
+}
+
